@@ -1,9 +1,10 @@
 # Tinyrossa
 
-*Tinyrossa* is an experimental compiler backend based on [Testarossa
- Intermediate Language][1], [ArchC][2] and [MachineArithmetic][3] implemented
- as part of Smalltalk-25, [our scientific
- programm](https://doi.org/10.1016/j.cola.2024.101275).
+*Tinyrossa* is an experimental compiler backend based on the
+[Testarossa Intermediate Language][1],
+authoritative formal [ISA semantics][2]
+and the [MachineArithmetic proof engine][3] implemented as part of our
+[Smalltalk-25 scientific programm](https://doi.org/10.1016/j.cola.2024.101275).
 
 As for compilation per se, Tinyrossa is a traditional compiler. It takes a
 program in the Testarossa Intermediate Language (TRIL), runs several
@@ -78,6 +79,6 @@ MIT. See [LICENSE](LICENSE)
 
 
 [1]: https://github.com/eclipse/omr/tree/master/doc/compiler/il
-[2]: https://github.com/shingarov/Pharo-ArchC
+[2]: https://github.com/shingarov/ISA
 [3]: https://jan.vrany.io/stx
 [4]: https://github.com/shingarov/MachineArithmetic/
