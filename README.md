@@ -12,9 +12,11 @@ optimization passes (TRIL-to-TRIL transformations), generates native code for
 desired target (TRIL-to-native transformation) and allocates registers (using
 modified reverse linear scan algorithm).
 
-As for the formal part, compilation step verification transforming both "before"
-and "after" TRIL programs into [MachineArithmetic's][3] "computational core"
-language and then proving both programs have required properties.
+The novel element in Tinyrossa is therefore the formal verification part.
+The required equivalence properties are verified by transforming TRIL into
+[MachineArithmetic's][3] dependently-typed higher-order functional
+"computational core" language, as we explain in our
+[«Programming'24» paper](https://dl.acm.org/doi/pdf/10.1145/3660829.3660838).
 
 Tinyrossa is work in progress.
 
