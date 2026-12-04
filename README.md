@@ -8,7 +8,7 @@ and the [MachineArithmetic proof engine][3] implemented as part of our
 
 As for compilation per se, Tinyrossa is a traditional compiler. It takes a
 program in the Testarossa Intermediate Language (TRIL), runs several
-optimization passed (TRIL-to-TRIL transformations), generates native code for
+optimization passes (TRIL-to-TRIL transformations), generates native code for
 desired target (TRIL-to-native transformation) and allocates registers (using
 modified reverse linear scan algorithm).
 
